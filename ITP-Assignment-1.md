@@ -15,3 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Your Name - [Assignment Title](url)
 * Athena - [Bee](https://www.notion.so/athenazhou/01-Intro-d9430e0e3cec4fe2b232f6498110bf1d?pvs=4)
+* Jiaqi - [Mountain](https://www.notion.so/01-Random-Walking-1f34477aaa17426ea419601fc15a7cca?pvs=4)
