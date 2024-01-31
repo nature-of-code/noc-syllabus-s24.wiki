@@ -1,0 +1,3 @@
+While reading the chapter, I was thinking about what animals had random movements, and I thought about a fly. I originally wanted to create a PNG of a fly moving randomly, but when I tried to do the loadImage, I would get a TypeError. So instead, I decided to draw a fly with shapes. The example only had random movements that were going left to right and it looked not natural, so I decided to make it move up and while as well. 
+
+[https://editor.p5js.org/ayc8052/sketches/_-2XED3Wt](https://editor.p5js.org/ayc8052/sketches/_-2XED3Wt)
