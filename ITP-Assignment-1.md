@@ -19,3 +19,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jiayi - [Spider](https://wujiayi6.wordpress.com/2024/01/29/nature-of-code-random-walk/)
 * Caroline - [Spaceship](https://wp.nyu.edu/sp24_noc/week-1-spaceship-turbulence/)
 * Yian - [Worms](https://yc23.notion.site/Worm-Test-e639312957ec4988b468670056c21b08?pvs=4)
+* Panithan - [Random Waterflow](https://www.taapani.com/nature-of-code/class-1)
