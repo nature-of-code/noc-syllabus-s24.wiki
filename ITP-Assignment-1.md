@@ -23,3 +23,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Matthew - [Blog](https://itpnyu-blog.matthewlaujh.com/Spring2024/ItpgGt2480TheNatureOfCode/Week1), [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/CXNMEpVja)
 * Astro - [Assignment 1: Random Walk Sketch](https://editor.p5js.org/sl7882/sketches/T_MPmMosS), [Blog](https://www.astrolee.com/post/1-nature-of-code) 
 * Jane - [Assignment 1](https://janecheng.notion.site/Week-1-Intro-406d797c335e49d38261ee4b237a1b69?pvs=4)
+* Tamanna - [Blog](https://www.notion.so/Random-Snake-Walk-2826eb1b0f5e4d4da11acc01cec614a6), [Sketch](https://editor.p5js.org/TammyJain1998/sketches/cjiXaiAYY)
