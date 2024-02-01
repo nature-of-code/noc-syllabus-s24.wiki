@@ -21,3 +21,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Yian - [Worms](https://yc23.notion.site/Worm-Test-e639312957ec4988b468670056c21b08?pvs=4)
 * Panithan - [Random Waterflow](https://www.taapani.com/nature-of-code/class-1)
 * Matthew - [Blog](https://itpnyu-blog.matthewlaujh.com/Spring2024/ItpgGt2480TheNatureOfCode/Week1), [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/CXNMEpVja)
+* Astro - [Assignment 1: Random Walk Sketch](https://editor.p5js.org/sl7882/sketches/T_MPmMosS), [Blog](https://www.astrolee.com/post/1-nature-of-code) 
