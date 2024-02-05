@@ -1,1 +1,0 @@
-https://yaojiejia.github.io/noc.html
