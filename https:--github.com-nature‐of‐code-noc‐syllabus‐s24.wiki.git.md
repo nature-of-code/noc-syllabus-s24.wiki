@@ -1,1 +1,0 @@
-[Junru-Blog](https://editor.p5js.org/jc11932/sketches/_jCVZQIEd)
