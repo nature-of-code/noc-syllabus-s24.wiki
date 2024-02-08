@@ -14,4 +14,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jiaqi Yi - [Arrival 8.0](https://openprocessing.org/sketch/2121872)
 * Daniel Wai - Noise Space [Github page](https://dannoblem.github.io/Week02-Noc-Vector-Noise/) [Github repo]
 * Alex Jia - [League of Dodging](https://yaojiejia.github.io/p2.html)
+* Jane Cheng - [Plant Simulation](https://janecheng.notion.site/Week-2-Vectors-9821f415f37d45cfbf6c6f3b0fd256a2?pvs=4)
 (https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
