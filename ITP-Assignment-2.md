@@ -12,4 +12,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Your Name - [Assignment Title](url)
 * Athena - [Updating Week 1 Bee](https://athenazhou.notion.site/02-Vectors-0a922d7f066b46aca15fc6d25219712a?pvs=4)
 * Jiaqi Yi - [Arrival 8.0](https://openprocessing.org/sketch/2121872)
-* Daniel Wai - Noise Space [Github page](https://dannoblem.github.io/Week02-Noc-Vector-Noise/) [Github repo](https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
+* Daniel Wai - Noise Space [Github page](https://dannoblem.github.io/Week02-Noc-Vector-Noise/) [Github repo]
+* Alex Jia - [League of Dodging](https://yaojiejia.github.io/p2.html)
+(https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
