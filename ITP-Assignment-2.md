@@ -12,7 +12,7 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Your Name - [Assignment Title](url)
 * Athena - [Updating Week 1 Bee](https://athenazhou.notion.site/02-Vectors-0a922d7f066b46aca15fc6d25219712a?pvs=4)
 * Jiaqi Yi - [Arrival 8.0](https://openprocessing.org/sketch/2121872)
-* Daniel Wai - Noise Space [Github page](https://dannoblem.github.io/Week02-Noc-Vector-Noise/) [Github repo]
+* Daniel Wai - Noise Space [Github page](https://dannoblem.github.io/Week02-Noc-Vector-Noise/) [Github repo](https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
 * Alex Jia - [League of Dodging](https://yaojiejia.github.io/p2.html)
 * Jane Cheng - [Plant Simulation](https://janecheng.notion.site/Week-2-Vectors-9821f415f37d45cfbf6c6f3b0fd256a2?pvs=4)
 * Caroline Chou- [Butterflies](https://wp.nyu.edu/sp24_noc/week-2-vectors/)
@@ -21,4 +21,3 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jiayi Wu - [Doodle Jump](https://wujiayi6.wordpress.com/2024/02/08/nature-of-code-vectors/)
 * Astro - [3D Random Walk](https://editor.p5js.org/sl7882/sketches/qll_CKElQ)
 
-(https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
