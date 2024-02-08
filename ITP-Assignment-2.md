@@ -15,5 +15,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Daniel Wai - Noise Space [Github page](https://dannoblem.github.io/Week02-Noc-Vector-Noise/) [Github repo]
 * Alex Jia - [League of Dodging](https://yaojiejia.github.io/p2.html)
 * Jane Cheng - [Plant Simulation](https://janecheng.notion.site/Week-2-Vectors-9821f415f37d45cfbf6c6f3b0fd256a2?pvs=4)
+* Caroline Chou- [Butterflies](https://wp.nyu.edu/sp24_noc/week-2-vectors/)
 
 (https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
