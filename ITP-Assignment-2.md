@@ -19,5 +19,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Panithan(Penny) -[water bubbles](https://www.taapani.com/nature-of-code/class-2)
 * Junru -[bouncing](https://junru-chen.notion.site/Week2-34e78836eaeb47b6a31916f34cb89e43?pvs=4)
 * Jiayi Wu - [Doodle Jump](https://wujiayi6.wordpress.com/2024/02/08/nature-of-code-vectors/)
+* Astro - [3D Random Walk](https://editor.p5js.org/sl7882/sketches/qll_CKElQ)
 
 (https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
