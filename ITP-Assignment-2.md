@@ -21,4 +21,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jiayi Wu - [Doodle Jump](https://wujiayi6.wordpress.com/2024/02/08/nature-of-code-vectors/)
 * Astro - [3D Random Walk](https://editor.p5js.org/sl7882/sketches/qll_CKElQ), [Blog](https://www.astrolee.com/post/2-nature-of-code)
 * Ellen - [pink!](https://www.notion.so/Week-2-c880468de70f44c08fd68b6e233adb74?pvs=4)
+* Proud - [Balls](https://editor.p5js.org/ca2969/full/xPOvTJEwt), [Blog](https://mighty-bacon-811.notion.site/Assignment2-34055f8f77a543cd8a06608f94a52df2)
 
