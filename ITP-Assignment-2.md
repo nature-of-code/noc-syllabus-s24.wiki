@@ -18,5 +18,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Caroline Chou- [Butterflies](https://wp.nyu.edu/sp24_noc/week-2-vectors/)
 * Panithan(Penny) -[water bubbles](https://www.taapani.com/nature-of-code/class-2)
 * Junru -[bouncing](https://junru-chen.notion.site/Week2-34e78836eaeb47b6a31916f34cb89e43?pvs=4)
+* Jiayi Wu - [Doodle Jump](https://wujiayi6.wordpress.com/2024/02/08/nature-of-code-vectors/)
 
 (https://github.com/DanNoblem/Week02-Noc-Vector-Noise)
