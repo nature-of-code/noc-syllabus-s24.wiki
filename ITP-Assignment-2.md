@@ -20,4 +20,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Junru -[bouncing](https://junru-chen.notion.site/Week2-34e78836eaeb47b6a31916f34cb89e43?pvs=4)
 * Jiayi Wu - [Doodle Jump](https://wujiayi6.wordpress.com/2024/02/08/nature-of-code-vectors/)
 * Astro - [3D Random Walk](https://editor.p5js.org/sl7882/sketches/qll_CKElQ), [Blog](https://www.astrolee.com/post/2-nature-of-code)
+* Ellen - [pink!](https://www.notion.so/Week-2-c880468de70f44c08fd68b6e233adb74?pvs=4)
 
