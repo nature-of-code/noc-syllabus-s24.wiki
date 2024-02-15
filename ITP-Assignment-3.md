@@ -19,4 +19,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Andrew Trousdale - [three body simulation](https://www.notion.so/Three-Body-Simulation-8d8bed6c613743139629df2307ae9b73?pvs=4)
 * Jane Cheng - [WebGL Dragon](https://janecheng.notion.site/Week-3-Forces-dcf1e9f7340141c6bead7feaf3d3704b?pvs=4)
 * Junru - [Solar](https://editor.p5js.org/jc11932/sketches/urkpa9l0I)
-
+* Alex -[arrow](https://yaojiejia.github.io/p3.html)
