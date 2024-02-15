@@ -14,5 +14,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Athena - [Disrupting Attraction](https://www.notion.so/athenazhou/03-Force-afc201ff715d4e65a614001505649b1c?pvs=4)
 * Daniel - Attraction [Repo](https://github.com/DanNoblem/Nature-of-code-Blog) [Blog](https://rough-buffer-c0b.notion.site/Nature-of-Code-9d493052118649dc9c2411d7bd30ac31?pvs=4)
 * Matthew - [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/sxQjePgPa), [Blog](https://itpnyu-blog.matthewlaujh.com/Spring2024/ItpgGt2480TheNatureOfCode/Week3)
+* Penny -  [tornado](https://editor.p5js.org/pk2785/sketches/0po9CDKTA)  ,  [Blog](https://www.taapani.com/nature-of-code/class-3)
 
 
