@@ -17,5 +17,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Penny -  [tornado](https://editor.p5js.org/pk2785/sketches/0po9CDKTA)  ,  [Blog](https://www.taapani.com/nature-of-code/class-3)
 * Caroline Chou - [Amoeba attempt](https://efficacious-antlion-cf0.notion.site/Week-3-Forces-bc12bd3e4f734a9a9bb39537c7d56997)
 * Andrew Trousdale - [three body simulation](https://www.notion.so/Three-Body-Simulation-8d8bed6c613743139629df2307ae9b73?pvs=4)
-
+* Jane Cheng - [WebGL Dragon](https://janecheng.notion.site/Week-3-Forces-dcf1e9f7340141c6bead7feaf3d3704b?pvs=4)
 
