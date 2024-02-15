@@ -13,5 +13,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jiaqi Yi - [Dune](https://openprocessing.org/sketch/2172705)
 * Athena - [Disrupting Attraction](https://www.notion.so/athenazhou/03-Force-afc201ff715d4e65a614001505649b1c?pvs=4)
 * Daniel - Attraction [Blog + Repo](https://github.com/DanNoblem/Nature-of-code-Blog)
+* Matthew - [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/sxQjePgPa), [Blog](https://itpnyu-blog.matthewlaujh.com/Spring2024/ItpgGt2480TheNatureOfCode/Week3)
 
 
