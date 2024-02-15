@@ -15,6 +15,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Daniel - Attraction [Repo](https://github.com/DanNoblem/Nature-of-code-Blog) [Blog](https://rough-buffer-c0b.notion.site/Nature-of-Code-9d493052118649dc9c2411d7bd30ac31?pvs=4)
 * Matthew - [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/full/sxQjePgPa), [Blog](https://itpnyu-blog.matthewlaujh.com/Spring2024/ItpgGt2480TheNatureOfCode/Week3)
 * Penny -  [tornado](https://editor.p5js.org/pk2785/sketches/0po9CDKTA)  ,  [Blog](https://www.taapani.com/nature-of-code/class-3)
-* Caroline Chou - [`Amoeba attempt `](https://efficacious-antlion-cf0.notion.site/Week-3-Forces-bc12bd3e4f734a9a9bb39537c7d56997)
+* Caroline Chou - [Amoeba attempt](https://efficacious-antlion-cf0.notion.site/Week-3-Forces-bc12bd3e4f734a9a9bb39537c7d56997)
 
 
