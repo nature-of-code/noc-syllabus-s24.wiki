@@ -1,9 +1,9 @@
 ## Reminders
 
-1. Review [Module 03](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module03-oscillation).
+1. Review [Module 03](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module03-osc).
 1. Post your link by Wednesday night, Feb 21
 
-### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module03-oscillation#assignment)
+### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module03-osc#assignment)
 
 ### Post your work
 
