@@ -20,3 +20,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Matthew - [slow generative waves](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/wTgIfEQrl)
 * Jiayi - [Rolling in Bowl](https://wujiayi6.wordpress.com/2024/02/22/nature-of-code-pendulummm/)
 * Junru - [Clock](https://editor.p5js.org/jc11932/sketches/GwV08Xiyr)
+* Alex - [Slingshot] (https://yaojiejia.github.io/p4.html)
