@@ -18,3 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jane - [Walking Motion](https://janecheng.notion.site/Week-4-Oscillating-Motion-b56247f3078f46188a21720d6ee6fa10?pvs=4)
 * Penny - [Pendulum drawing](https://editor.p5js.org/pk2785/sketches/HD_0HaZA8) , [Blog](https://www.taapani.com/nature-of-code/class-4)
 * Matthew - [slow generative waves](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/wTgIfEQrl)
+* Jiayi - [Rolling in Bowl](https://wujiayi6.wordpress.com/2024/02/22/nature-of-code-pendulummm/)
