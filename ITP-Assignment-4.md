@@ -21,3 +21,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jiayi - [Rolling in Bowl](https://wujiayi6.wordpress.com/2024/02/22/nature-of-code-pendulummm/)
 * Junru - [Clock](https://editor.p5js.org/jc11932/sketches/GwV08Xiyr)
 * Alex - [Slingshot](https://yaojiejia.github.io/p4.html)
+* Daniel - [Wave](https://dannoblem.github.io/Nature-of-code-Blog/Oscillation/)
