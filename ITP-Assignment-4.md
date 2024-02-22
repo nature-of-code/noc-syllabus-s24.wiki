@@ -12,3 +12,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Your Name - [Assignment Title](url)
 * Jiaqi Yi - [Yoyo](https://editor.p5js.org/YiJiaqi/sketches/Ilmzw2EUf)
 * Athena - [Trampoline](https://athenazhou.notion.site/04-Angles-8a8d5f981b48435abf61ad908d41495c?pvs=4)
+* Astro - [Gravitational Attraction & Oscillation](https://editor.p5js.org/sl7882/sketches/XfSg_FylT), [Blog](https://editor.p5js.org/sl7882/full/4sHIEMCjI)
