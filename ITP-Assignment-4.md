@@ -16,4 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Andrew - [oscillation experiment](https://literate-skate-d28.notion.site/Oscillation-Experiment-ff39674576b9490a84cdc034d88efc58?pvs=25)
 * Caroline [Lava lamp like](https://efficacious-antlion-cf0.notion.site/Week-4-Oscillation-2b506eb0ac20441386c38642218e8758?pvs=74)
 * Jane - [Walking Motion](https://janecheng.notion.site/Week-4-Oscillating-Motion-b56247f3078f46188a21720d6ee6fa10?pvs=4)
-* Penny - [Pandulum](https://editor.p5js.org/pk2785/sketches/HD_0HaZA8)
+* Penny - [Pendulum](https://editor.p5js.org/pk2785/sketches/HD_0HaZA8)
