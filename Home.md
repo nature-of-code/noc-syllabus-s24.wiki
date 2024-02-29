@@ -4,4 +4,4 @@
 * [Assignment 3](ITP-Assignment-3) - forces
 * [Assignment 4](ITP-Assignment-4) - oscillation
 * [Assignment 5](ITP-Assignment-5) - particle systems
-* [Simulation Project](Simulation Project) - March 14
+* [Simulation Project](Simulation-Project) - March 14
