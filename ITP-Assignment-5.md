@@ -16,3 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jane - [Brush & Social Energy Sim](https://janecheng.notion.site/Week-5-Particle-Systems-097b5d82bc6f4f59b558c2cfdfc1acba?pvs=4)
 * Caroline - [Moon and stars](https://efficacious-antlion-cf0.notion.site/Week-5-Particle-System-b21501ed68c14e1597999a1c608e9dc1)
 * Matthew - [Refactored + Blend + 3D Shapes Forces Particles](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/DEjTLEWuP)
+* Andrew - [simplex amoeba](https://editor.p5js.org/ajt521/sketches/oQW83W4sU)
