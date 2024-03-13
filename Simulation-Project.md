@@ -17,6 +17,6 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Junru -
 * Yian -
 * Tamanna -
-* Andrew -
+* Andrew - [reynolds drawers](https://www.notion.so/Reynolds-Drawers-bcdd9b9ed4b0472fa14a85a43c2202b0)
 * Daniel -
 
