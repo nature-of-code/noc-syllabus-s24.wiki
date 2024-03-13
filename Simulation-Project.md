@@ -16,7 +16,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Matthew -
 * Junru -
 * Yian -
-* Tamanna -
+* Tamanna - [Shifting Temperatures](https://www.notion.so/Decreasing-Temperature-Simulation-Project-b8a9954b1c214c04941ace7413ed6e82?pvs=4)
 * Andrew - [reynolds drawers](https://www.notion.so/Reynolds-Drawers-bcdd9b9ed4b0472fa14a85a43c2202b0)
 * Daniel -
 
