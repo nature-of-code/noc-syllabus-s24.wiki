@@ -8,7 +8,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Tamanna - [Shifting Temperatures](https://www.notion.so/Decreasing-Temperature-Simulation-Project-b8a9954b1c214c04941ace7413ed6e82?pvs=4)
 * Jiayi - [Chivalry](https://github.com/Typemaster32/Chivalry)
 * Jackie - [Raining Poetry](https://steady-hisser-426.notion.site/Raining-Poetry-0f41fb3cf1dd470eb4375d2f4e6f288d)
-* Panithan - [Jellyfish Blog](https://www.taapani.com/nature-of-code/class-6), [Sketch](https://editor.p5js.org/pk2785/full/gOgUrQqUh)
+* Panithan - [Jellyfish Blog](https://www.taapani.com/nature-of-code/class-6)  ,  [Sketch](https://editor.p5js.org/pk2785/full/gOgUrQqUh)
 * Ellen - [Bird flocking + terrain generation with noise](https://octagonal-clarinet-bbd.notion.site/Bird-flocking-Terrain-generation-6f1f7366b5224e4eaaf0ac087705cebe?pvs=4)
 * Proud - [Germs](https://editor.p5js.org/ca2969/full/PqjV9U0Hu) | [Blog](https://mighty-bacon-811.notion.site/Germs-Like-Simulation-Projects-Midterm-5d884c2b89b04affa3b444776581d32e?pvs=4)
 * Jiaqi - [Chivalry](https://github.com/Typemaster32/Chivalry)
