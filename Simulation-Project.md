@@ -10,7 +10,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Jackie -
 * Panithan - [Jellyfish](https://www.taapani.com/nature-of-code/class-6)
 * Ellen - [Bird flocking + terrain generation with noise](https://octagonal-clarinet-bbd.notion.site/Bird-flocking-Terrain-generation-6f1f7366b5224e4eaaf0ac087705cebe?pvs=4)
-* Proud -
+* Proud - [Germs](https://editor.p5js.org/ca2969/full/PqjV9U0Hu)
 * Jiaqi -
 * Athena - [Stained Glass](https://www.notion.so/athenazhou/Simulation-Project-9fe934dad0d94a169ffc5d5489cdf067?pvs=4)
 * Jane - [Dragon & Flower Revision](https://janecheng.notion.site/Week-7-Physics-Libraries-71f86e4c8bbc45c48290ef3e42beb89f?pvs=4)
