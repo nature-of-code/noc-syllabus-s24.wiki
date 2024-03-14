@@ -19,3 +19,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Andrew - [simplex amoeba](https://editor.p5js.org/ajt521/sketches/oQW83W4sU)
 * Daniel - [More Classes and Systems](https://dannoblem.github.io/Nature-of-code-Blog/Systems/) [Blog](https://rough-buffer-c0b.notion.site/Week-4-Systems-bf1a3f1555484ab3a688b00c4e4fe659?pvs=4)
 * Astro - [Particle Waterfall](https://editor.p5js.org/sl7882/sketches/bkOmZadLa)
+* Junru - [Firework](https://editor.p5js.org/jc11932/sketches/4e0cLEJ9W)
