@@ -3,12 +3,12 @@
 Here are the **[project documentation and presentation guidelines](https://github.com/nature-of-code/noc-syllabus-S24/blob/main/projects/simulation/README.md)**. I've randomized your names below for a presentation order. Feel free to move yourself around if you prefer to present earlier or later in the class.
 
 * Name - [Project Title](project url)
-* Panithan -
 * Astro -
 * Tamanna - [Shifting Temperatures](https://www.notion.so/Decreasing-Temperature-Simulation-Project-b8a9954b1c214c04941ace7413ed6e82?pvs=4)
 * Caroline -
 * Jiayi -
 * Jackie -
+* Panithan -
 * Ellen -
 * Proud -
 * Jiaqi -
