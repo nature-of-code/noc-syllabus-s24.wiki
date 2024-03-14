@@ -8,7 +8,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Caroline -
 * Jiayi -
 * Jackie -
-* Panithan -
+* Panithan - [Jellyfish](https://www.taapani.com/nature-of-code/class-6)
 * Ellen -
 * Proud -
 * Jiaqi -
