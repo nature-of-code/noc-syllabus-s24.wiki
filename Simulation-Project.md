@@ -15,7 +15,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Athena - [Stained Glass](https://www.notion.so/athenazhou/Simulation-Project-9fe934dad0d94a169ffc5d5489cdf067?pvs=4)
 * Jane - [Dragon & Flower Revision](https://janecheng.notion.site/Week-7-Physics-Libraries-71f86e4c8bbc45c48290ef3e42beb89f?pvs=4)
 * Matthew -
-* Junru -
+* Junru - [3D Firework](https://junru-chen.notion.site/Simulation-Project-3D-Firework-09ad32cf19984708a425ee13d5df0ed9?pvs=4)
 * Yian -
 * Andrew - [reynolds drawers](https://www.notion.so/Reynolds-Drawers-bcdd9b9ed4b0472fa14a85a43c2202b0)
 * Daniel -
