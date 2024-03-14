@@ -4,8 +4,8 @@ Here are the **[project documentation and presentation guidelines](https://githu
 
 * Name - [Project Title](project url)
 * Astro -
+* Caroline - [Sound Visualization](https://docs.google.com/presentation/d/1RgSgaMp5RYxVx2frPVD23IKZWp17lX1HCDWcKMWjSNg/edit?usp=sharing)
 * Tamanna - [Shifting Temperatures](https://www.notion.so/Decreasing-Temperature-Simulation-Project-b8a9954b1c214c04941ace7413ed6e82?pvs=4)
-* Caroline -
 * Jiayi -
 * Jackie -
 * Panithan - [Jellyfish](https://www.taapani.com/nature-of-code/class-6)
