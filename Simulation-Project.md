@@ -7,7 +7,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Caroline - [Sound Visualization](https://docs.google.com/presentation/d/1RgSgaMp5RYxVx2frPVD23IKZWp17lX1HCDWcKMWjSNg/edit?usp=sharing)
 * Tamanna - [Shifting Temperatures](https://www.notion.so/Decreasing-Temperature-Simulation-Project-b8a9954b1c214c04941ace7413ed6e82?pvs=4)
 * Jiayi -
-* Jackie -
+* Jackie - [Raining Poetry](https://steady-hisser-426.notion.site/Raining-Poetry-0f41fb3cf1dd470eb4375d2f4e6f288d)
 * Panithan - [Jellyfish](https://www.taapani.com/nature-of-code/class-6)
 * Ellen - [Bird flocking + terrain generation with noise](https://octagonal-clarinet-bbd.notion.site/Bird-flocking-Terrain-generation-6f1f7366b5224e4eaaf0ac087705cebe?pvs=4)
 * Proud - [Germs](https://editor.p5js.org/ca2969/full/PqjV9U0Hu)
