@@ -21,5 +21,6 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Andrew - [reynolds drawers](https://www.notion.so/Reynolds-Drawers-bcdd9b9ed4b0472fa14a85a43c2202b0)
 * Daniel - [Euphausiacea](https://dannoblem.github.io/Nature-of-code-Blog/) | [Blog Link](https://rough-buffer-c0b.notion.site/Simulation-Projet-a796cc76a9cb44aaa652135a4c17d452?pvs=4)
 * Micah - https://docs.google.com/presentation/d/1M_-IU5nN_U5_Z89vM0YS0skUKKXGdX85jQrYTV_2A3Y/edit?usp=sharing
+* Ruihao - https://docs.google.com/document/d/1iLPFUHJO4bTsG7TgRQgf4EtHhyU9EPPdL_NnJlKjQ2U/edit?usp=sharing
 
 
