@@ -1,7 +1,7 @@
 ## Reminders
 
 1. Review [Module 7](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module07-fractals-ca).
-1. Post your link by Wednesday night, Feb 21
+1. Post your link by Wednesday night, April 3
 
 ### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module07-fractals-ca#assignment)
 
