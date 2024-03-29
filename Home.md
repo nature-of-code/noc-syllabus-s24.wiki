@@ -5,3 +5,4 @@
 * [Assignment 4](ITP-Assignment-4) - oscillation
 * [Assignment 5](ITP-Assignment-5) - particle systems
 * [Simulation Project](Simulation-Project) - March 14
+* [Assignment 6](ITP-Assignment-6) - CA and Fractals
