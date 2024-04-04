@@ -16,3 +16,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Caroline - [Fractals & L-system](https://efficacious-antlion-cf0.notion.site/Week-10-Fractals-L-systems-f51a00f6d96f466798504e2e371bf9e5?pvs=74)
 * Panithan(Penny) - [Blog](https://www.taapani.com/nature-of-code/class-7) , [CA1](https://editor.p5js.org/pk2785/sketches/i4DIP0R50) ,  [CA2](https://editor.p5js.org/pk2785/sketches/hBHZl319Q)
 * Jane - [Growing Branches](https://janecheng.notion.site/Week-9-Fractals-and-Cellular-Automata-77b1489363a848bfbfcac6ffcf474f62?pvs=4)
+* Proud - [Re game of life](https://editor.p5js.org/ca2969/sketches/Tvv1MtQng)
+
