@@ -14,4 +14,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Yian - [Fractals](https://yc23.notion.site/Fractals-864e8a1831cd4395b5a99c59e9b4ad15?pvs=4)
 * Matthew - [Game of Life with Alphabets and new rules](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/LZ2z_4AV_)
 * Caroline - [Fractals & L-system](https://efficacious-antlion-cf0.notion.site/Week-10-Fractals-L-systems-f51a00f6d96f466798504e2e371bf9e5?pvs=74)
-* Panithan(Penny) - [sketch1](https://editor.p5js.org/pk2785/sketches/i4DIP0R50),  [sketch2](https://editor.p5js.org/pk2785/sketches/hBHZl319Q), [Blog](https://www.taapani.com/nature-of-code/class-7)
+* Panithan(Penny) - [CA1](https://editor.p5js.org/pk2785/sketches/i4DIP0R50) ,  [CA2](https://editor.p5js.org/pk2785/sketches/hBHZl319Q) , [Blog](https://www.taapani.com/nature-of-code/class-7)
