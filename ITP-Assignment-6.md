@@ -17,4 +17,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Panithan(Penny) - [Blog](https://www.taapani.com/nature-of-code/class-7) , [CA1](https://editor.p5js.org/pk2785/sketches/i4DIP0R50) ,  [CA2](https://editor.p5js.org/pk2785/sketches/hBHZl319Q)
 * Jane - [Growing Branches](https://janecheng.notion.site/Week-9-Fractals-and-Cellular-Automata-77b1489363a848bfbfcac6ffcf474f62?pvs=4)
 * Proud - [Re game of life](https://editor.p5js.org/ca2969/sketches/Tvv1MtQng)
+* Andrew - [yin yang CA](https://editor.p5js.org/ajt521/sketches/vmn9B8zVC)
 
