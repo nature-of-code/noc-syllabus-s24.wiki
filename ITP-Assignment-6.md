@@ -12,3 +12,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Your Name - [Assignment Title](url)
 * Athena - [Game of Life with Attractors](https://www.notion.so/athenazhou/07-Cellular-Automata-f3c42ac8c9434edda630728d1ee01d1b?pvs=4)
 * Yian - [Fractals](https://yc23.notion.site/Fractals-864e8a1831cd4395b5a99c59e9b4ad15?pvs=4)
+* Yian - [Game of Life with Alphabets and new rules](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/LZ2z_4AV_)
