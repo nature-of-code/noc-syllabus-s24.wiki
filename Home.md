@@ -6,3 +6,6 @@
 * [Assignment 5](ITP-Assignment-5) - particle systems
 * [Simulation Project](Simulation-Project) - March 14
 * [Assignment 6](ITP-Assignment-6) - CA and Fractals
+* [Final Project Proposals](Project-Proposals)
+* [Final Project Testing](Project-Testing)
+* [Final Project Documentation](Project-Documentation)
