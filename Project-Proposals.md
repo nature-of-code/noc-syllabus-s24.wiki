@@ -7,14 +7,15 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 ### April 11
 * Athena -
 * Jackie -
-* Tamanna -
 * Astro -
 * Matthew -
 * Proud -
 * Jiayi -
 * Caroline -
+* Yian -
 
 ### April 18
+* Tamanna -
 * Junru -
 * Jane -
 * Jiaqi -
@@ -22,4 +23,4 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Ellen -
 * Daniel -
 * Andrew -
-* Yian -
+
