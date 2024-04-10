@@ -6,12 +6,12 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 
 ### April 11
 * Athena -
+* Caroline -
 * Jackie -
 * Astro -
 * Matthew -
 * Proud -
 * Jiayi -
-* Caroline -
 * Yian -
 
 ### April 18
