@@ -9,7 +9,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Caroline - [From Contamination to Remediation](https://docs.google.com/presentation/d/1oZC-3lqrXonPunB5fs99Bz1Yeah9VoLX9kyZgV2PdTM/edit?usp=sharing)
 * Jackie -
 * Astro - [Shape Shifter Proposal](https://docs.google.com/presentation/d/1CgWW7gBOVYGhPpKLda5iiVmwrUDMWyzmEe2kmdfr79A/edit?usp=sharing)
-* Matthew -
+* Matthew - [<   > Communicators Proposal](https://docs.google.com/presentation/d/1VkZQgZfvjrIsepG-KDV583mkagmBqtnmiWebG-B-xiE/edit?usp=sharing)
 * Proud - [Mindflow](https://mighty-bacon-811.notion.site/FINAL-PROJECT-53ba79f4c01b4036a77181bd30cd8ce8?pvs=4)
 * Jiayi - [The Slime Puppet](https://wujiayi6.wordpress.com/2024/04/11/nature-of-code-final-proposal/)
 * Yian -
