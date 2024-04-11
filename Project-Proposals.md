@@ -13,13 +13,13 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Proud -
 * Jiayi -
 * Yian -
+* Panithan(Penny) - [Jellyfish : Soft Body Physics](https://www.taapani.com/nature-of-code/final-1)
 
 ### April 18
 * Tamanna -
 * Junru -
 * Jane -
 * Jiaqi -
-* Panithan -
 * Ellen -
 * Daniel -
 * Andrew -
