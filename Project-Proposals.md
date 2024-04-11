@@ -11,7 +11,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Astro -
 * Matthew -
 * Proud -
-* Jiayi -
+* Jiayi - [The Slime Puppet](https://wujiayi6.wordpress.com/2024/04/11/nature-of-code-final-proposal/)
 * Yian -
 * Panithan(Penny) - [Jellyfish : Soft Body Physics](https://www.taapani.com/nature-of-code/final-1)
 
