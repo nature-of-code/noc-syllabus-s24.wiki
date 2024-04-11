@@ -6,7 +6,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 
 ### April 11
 * Athena - [Project Proposal](https://athenazhou.notion.site/Final-Project-Proposal-c6591cfabfe44f929e2b12586b8c8333?pvs=4)
-* Caroline -
+* Caroline - [From Contamination to Remediation](https://docs.google.com/presentation/d/1oZC-3lqrXonPunB5fs99Bz1Yeah9VoLX9kyZgV2PdTM/edit?usp=sharing)
 * Jackie -
 * Astro -
 * Matthew -
