@@ -12,7 +12,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Matthew - [<   > Communicators Proposal](https://docs.google.com/presentation/d/1VkZQgZfvjrIsepG-KDV583mkagmBqtnmiWebG-B-xiE/edit?usp=sharing)
 * Proud - [Mindflow](https://mighty-bacon-811.notion.site/FINAL-PROJECT-53ba79f4c01b4036a77181bd30cd8ce8?pvs=4)
 * Jiayi - [The Slime Puppet](https://wujiayi6.wordpress.com/2024/04/11/nature-of-code-final-proposal/)
-* Yian -
+* Yian - [Fungus](https://yc23.notion.site/Proposal-297ae41c68824186ad4f21b7d0e0cb04?pvs=4)
 * Panithan(Penny) - [Jellyfish : Soft Body Physics](https://www.taapani.com/nature-of-code/final-1)
 
 ### April 18
