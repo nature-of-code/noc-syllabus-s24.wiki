@@ -5,7 +5,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Name - [Project Title](project url)
 
 ### April 11
-* Athena -
+* Athena - [Project Proposal](https://athenazhou.notion.site/Final-Project-Proposal-c6591cfabfe44f929e2b12586b8c8333?pvs=4)
 * Caroline -
 * Jackie -
 * Astro -
