@@ -18,7 +18,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 ### April 18
 * Tamanna & Jiaqi - [Final Project](https://www.notion.so/Final-Project-Proposal-ecbb0c12ed5444fda4f246e2f61fe560?pvs=4)
 * Junru -
-* Jane -
+* Jane - [Brush Generation](https://janecheng.notion.site/Week-11-ef550836998b465e9f4202db65712974?pvs=4)
 * Ellen - [Untitled](https://octagonal-clarinet-bbd.notion.site/Final-Proposal-352f0c0b158a442eb8b01d7909e770ca?pvs=4)
 * Daniel -
 * Andrew -
