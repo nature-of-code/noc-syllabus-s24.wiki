@@ -16,10 +16,9 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Panithan(Penny) - [Jellyfish : Soft Body Physics](https://www.taapani.com/nature-of-code/final-1)
 
 ### April 18
-* Tamanna -
+* Tamanna & Jiaqi - [Final Project](https://www.notion.so/Final-Project-Proposal-ecbb0c12ed5444fda4f246e2f61fe560?pvs=4)
 * Junru -
 * Jane -
-* Jiaqi -
 * Ellen -
 * Daniel -
 * Andrew -
