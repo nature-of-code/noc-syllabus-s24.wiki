@@ -12,7 +12,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Matthew -
 * Proud -
 * Andrew -
-* Panithan(Penny) -
+* Panithan(Penny) - [Jellyfish](https://www.taapani.com/nature-of-code/final-project)
 * Junru -
 * BREAK
 * Ellen -
