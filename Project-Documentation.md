@@ -7,6 +7,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 12:10: Welcome! 👋
 * Jackie -
 * Astro -
+* Tamanna & Jiaqi -
 * Matthew -
 * Proud -
 * Andrew -
@@ -18,7 +19,6 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Daniel -
 * Yian -
 * Jane -
-* Tamanna & Jiaqi -
 * Athena - [Population Flocking](https://athenazhou.notion.site/Documentation-e5a911fd0e3e4ede903797a8fc1fd42e?pvs=4)
 * Jiayi -
 
