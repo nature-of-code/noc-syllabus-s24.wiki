@@ -7,7 +7,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 12:10: Welcome! 👋
 * Jackie -
 * Astro -
-* Tamanna & Jiaqi -
+* Tamanna & Jiaqi - [Mandala](https://www.notion.so/Mandala-cab5805093144a3d8fff920dd0d3630c?pvs=4)
 * Matthew -
 * Proud -
 * Andrew -
