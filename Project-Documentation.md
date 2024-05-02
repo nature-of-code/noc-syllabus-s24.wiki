@@ -13,7 +13,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Proud - [MindScape](https://mighty-bacon-811.notion.site/MindScape-2ee76c68b0054c7596a7146991d7b3cf?pvs=4)
 * Andrew -
 * Panithan(Penny) - [Jellyfish](https://www.taapani.com/nature-of-code/final-project)
-* Junru -
+* Junru -[snow](https://junru-chen.notion.site/Final-019f4d29419a4fa19a7375a6bf53a358?pvs=4)
 * BREAK
 * Ellen - [Untitled Meditation experience](https://octagonal-clarinet-bbd.notion.site/Final-Documentation-e2466c9b9c164eb5a420f6ccd5b52ede?pvs=4)
 * Daniel -
