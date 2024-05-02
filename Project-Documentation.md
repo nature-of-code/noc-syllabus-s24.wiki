@@ -5,9 +5,9 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 ### Schedule and Documentation Links:
 
 * 12:10: Welcome! 👋
+* Caroline - [Gowanus Game](https://efficacious-antlion-cf0.notion.site/Gowanus-Game-From-Contamination-to-Remediation-3e1e5af524c74a84b3a2656e4ccf99e6)
 * Jackie -
 * Astro -
-* Caroline - [Gowanus Game](https://efficacious-antlion-cf0.notion.site/Gowanus-Game-From-Contamination-to-Remediation-3e1e5af524c74a84b3a2656e4ccf99e6)
 * Tamanna & Jiaqi - [Mandala](https://www.notion.so/Mandala-cab5805093144a3d8fff920dd0d3630c?pvs=4)
 * Matthew -
 * Proud -
