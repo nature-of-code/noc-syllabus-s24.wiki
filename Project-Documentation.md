@@ -15,7 +15,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Panithan(Penny) - [Jellyfish](https://www.taapani.com/nature-of-code/final-project)
 * Junru -
 * BREAK
-* Ellen -
+* Ellen - [Untitled Meditation experience](https://octagonal-clarinet-bbd.notion.site/Final-Documentation-e2466c9b9c164eb5a420f6ccd5b52ede?pvs=4)
 * Daniel -
 * Yian -
 * Jane -
