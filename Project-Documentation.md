@@ -7,12 +7,12 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * 12:10: Welcome! 👋
 * Jackie -
 * Astro -
-* Caroline -
 * Matthew -
 * Proud -
 * Andrew -
 * Panithan(Penny) -
 * Junru -
+* Caroline -
 * BREAK
 * Ellen -
 * Daniel -
