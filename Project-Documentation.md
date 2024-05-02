@@ -13,7 +13,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Andrew -
 * Panithan(Penny) -
 * Junru -
-* Caroline -
+* Caroline - [Gowanus Game](https://efficacious-antlion-cf0.notion.site/Gowanus-Game-From-Contamination-to-Remediation-3e1e5af524c74a84b3a2656e4ccf99e6)
 * BREAK
 * Ellen -
 * Daniel -
