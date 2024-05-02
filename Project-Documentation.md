@@ -20,6 +20,6 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Yian -
 * Jane -
 * Athena - [Population Flocking](https://athenazhou.notion.site/Documentation-e5a911fd0e3e4ede903797a8fc1fd42e?pvs=4)
-* Jiayi -
+* Jiayi - [Slime](https://editor.p5js.org/Jiayi0154/sketches/M2ChV68YU)
 
 
