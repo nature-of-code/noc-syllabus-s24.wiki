@@ -17,7 +17,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * BREAK
 * Ellen - [Untitled Meditation experience](https://octagonal-clarinet-bbd.notion.site/Final-Documentation-e2466c9b9c164eb5a420f6ccd5b52ede?pvs=4)
 * Daniel -
-* Yian -
+* Yian - [Fractals](https://yc23.notion.site/Final-Documentation-345fbc03157a438db4694e300c799385?pvs=4)
 * Jane -
 * Athena - [Population Flocking](https://athenazhou.notion.site/Documentation-e5a911fd0e3e4ede903797a8fc1fd42e?pvs=4)
 * Jiayi - [Slime](https://editor.p5js.org/Jiayi0154/sketches/M2ChV68YU)
