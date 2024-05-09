@@ -11,7 +11,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Tamanna & Jiaqi - [Mandala](https://www.notion.so/Mandala-cab5805093144a3d8fff920dd0d3630c?pvs=4)
 * Matthew -
 * Proud - [MindScape](https://mighty-bacon-811.notion.site/MindScape-2ee76c68b0054c7596a7146991d7b3cf?pvs=4)
-* Andrew -
+* Andrew - [perspective experiments](https://literate-skate-d28.notion.site/Perspective-Illusion-Experiment-c1fa7ec04e104b28b332ced50aadbffc)
 * Panithan(Penny) - [Jellyfish](https://www.taapani.com/nature-of-code/final-project)
 * Junru -[snow](https://junru-chen.notion.site/Final-019f4d29419a4fa19a7375a6bf53a358?pvs=4)
 * BREAK
