@@ -22,4 +22,4 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Ellen - [Untitled](https://octagonal-clarinet-bbd.notion.site/Final-Proposal-352f0c0b158a442eb8b01d7909e770ca?pvs=4)
 * Daniel -
 * Andrew -
-
+* Yuris -
